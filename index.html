@@ -7,33 +7,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <table id="cabeçalho">
-        <tr>
-            <th>Fabrício</th>
-            <th>Sobre</th>
-            <th>Habilidades</th>
-            <th>Projetos</th>
-            <th>Contatos</th>
-        </tr>
-    </table> <br> <br><br>
+    <header>
+        <nav class="cabeçalho">
+            <h2 id="nome_inicio">Fabrício</h2>
+            <a href="#" id="sobre">Sobre</a>
+            <a href="#" id="habilidades">Habilidades</a>
+            <a href="#" id="projetos">Projetos</a>
+            <a href="#" id="contatos">Contatos</a>
+        </nav>
+    </header> <br><br><br>
 
-    <div style="display: flex; gap: 20px;">
-        <img src="IMG_8415.jpg" alt="foto minha" style="width: 150px;">
-        <div style="flex: 1;">
-          <h2 id="titulos">Sobre</h2>
-          <p>Meu nome é Fabrício Silva Nogueira, tenho 18 <br>
+    <div class="imagem-texto">
+        <img src="IMG_8415.jpg" alt="minha foto">
+        <p>Meu nome é Fabrício Silva Nogueira, tenho 18 <br>
             anos e moro na zona norte de São Paulo. <br>
             Tenho muito interesse em seguir na área da <br>
-            tecnologia como desenvolvedor de software.</p>
-        </div>
+            tecnologia como desenvolvedor de software.
+            </p>
       </div>
+
       <br><br><br>
 <div id="habilidades">
-<h2 id="titulos">Habilidades</h2>
-<p>- Curso de Tecnologia da Informação e
+<h1 id="titulos">Habilidades e Softskills:</h1>
+<p id="paragrafos">- Curso de Tecnologia da Informação e
 Inclusão Digital</p>
-<h2 id="titulos">Softskills</h2>
-<p>- Proatividade e Adaptabilidade <br>
+<p id="paragrafos">- Proatividade e Adaptabilidade <br>
     - Trabalho em equipe</p>
 </div>
 <div id="imagens_logo">
@@ -42,16 +40,19 @@ Inclusão Digital</p>
     <img src="logo ppt.png" alt="" style="width: 150px;">
 </div>
 <div id="netflix">
-    <h2 id="titulos">Projetos:</h2> <img src="printsitenetflix.png" alt="" style="width: 600px;"> 
+    <h1 id="titulos">Projetos:</h1> <img src="printsitenetflix.png" alt="" style="width: 600px;"> 
 </div>
-    <h2 id="titulos">GitHub:</h2> <img src="print_perfil_git.png" alt="" style="width: 200px;">
+    <h1 id="titulos">GitHub:</h1> <p id="cliqueaqui_github">CLIQUE AQUI ⬇</p> <a href="https://github.com/fabricio-10"><div class="fotogit"><img src="print_perfil_git.png" alt="" style="width: 200px;"></div></a>
 
     <br><br>
-    <h2 id="titulos">Contatos:</h2><img src="telepreto.png" alt="" style="width: 50px;">
-    <p>- Telefone: (11) 97292-4072 <br>
+    <div class="logo_telefonepreto">
+    <h1 id="titulos">Contatos:</h1><img src="telefone_preto.png" alt="" style="width: 50px;">
+    <p id="paragrafos">- Telefone: (11) 97292-4072 <br>
        - Email: fabricionogueira2007@gmail.com</p>
+    
+    </div>
        <br>
-    <div style="display: flex; gap: 20px;">
+    <div class="logo_zap">
        <img src="whats.png" alt="" style="width: 45px;"><h3>Clique aqui para enviar uma mnesagem para meu whatsapp</h3>
     </div>
 
@@ -73,6 +74,8 @@ Inclusão Digital</p>
 
 
 
+
+  
 
     
 </body>
