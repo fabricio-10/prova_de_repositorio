@@ -16,10 +16,16 @@ body{
                text-align: center;
                
 }
-.cabeçalho{
-    display: inline-block;
-    width: 1500px;
+
+#nome_inicio{
+  font-family: "Open Sans", sans-serif;
+font-optical-sizing: auto;
+font-weight: weight;
+font-style: normal;
+font-variation-settings:
+  "wdth" 100;
 }
+
 
 #titulo2{
     text-align: center;
@@ -30,6 +36,7 @@ body{
 #imagens_logo{
     text-align: center;
 }
+
 #netflix{
     text-align: center;
 }
@@ -49,30 +56,21 @@ body{
 }
 
 
-.imagem-texto {
-    display: flex; /* Alinha os elementos em linha com a img */
-    align-items: center; /* Centraliza verticalmente os elementos */
-    font-size: x-large;
-  }
-  
-  .imagem-texto img {
-    margin-right: 15px; /* Adiciona um espaço entre a imagem e o texto */
-    /* Outras propriedades de imagem, como width e height */
-    width: 250px;
-  }
-
-
-#nome_inicio{
-    font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: weight;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
-}
-
 #cliqueaqui_github{
     text-align: center;
     font-size: large;
 }
 
+#texto_lateraldaimagem{
+  font-size: x-large;
+}
+
+#titulo_lateraldaimagem{
+  font-size: x-large;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+  "wdth" 100;
+}
